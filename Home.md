@@ -12,17 +12,13 @@ Animals (herbivores and carnivores)
     protected static final int initialEnergy      = 3;   // initial energy of animal
     private static final double energyLostPerMove = 0.1; // energy animal loses per move
 
-    protected static final int maxEnergy          = 5 + rand.nextInt(10 - 5 + 1);  // energy at which animal can no longer 
-                                                                                      feed
-    protected static final int energyGainPerFeed  = 2 + rand.nextInt(4 - 2 + 1); // energy animal gains per feed
-    private static final int energyCanGiveBirth   = 4 + rand.nextInt(6 - 4 + 1);   // energy at which animal can start 
-                                                                                      giving birth
-    private static final int lowestCanBirthAge    = 5 + rand.nextInt(20 - 5 + 1);  // lowest age at which animal can give 
-                                                                                      birth
-    private static final int highestCanBirthAge   = 30 + rand.nextInt(60 - 30 + 1);  // highest age at which animal can 
-                                                                                        still give birth
+    protected static final int maxEnergy    = 5 + rand.nextInt(10 - 5 + 1);  // energy at which animal can no longer feed
+    protected static final int energyGainPerFeed = 2 + rand.nextInt(4 - 2 + 1); // energy animal gains per feed
+    private static final int energyCanGiveBirth = 4 + rand.nextInt(6 - 4 + 1);   // energy at which animal can start giving birth
+    private static final int lowestCanBirthAge = 5 + rand.nextInt(20 - 5 + 1);  // lowest age at which animal can give birth
+    private static final int highestCanBirthAge = 30 + rand.nextInt(60 - 30 + 1);  // highest age at which animal can still give birth
     protected static final int lifeExpectancy = 10 + randomNumbers.nextInt(50 - 50 + 1);
-```c++
+```
 
 Plants only require lifeExpectancy, since they don't move or eat.
 
