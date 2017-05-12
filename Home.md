@@ -1,4 +1,4 @@
-##Version 2.0 of Artificial-Life
+## Version 2.0 of Artificial-Life
 
 Artificial-Life attempts to recreate a primitive Earth, populated by plants, herbivores, and carnivores. 
 
